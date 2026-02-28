@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space-900: #0a0a0f;
+  --color-space-800: #0f0f1a;
+  --color-space-700: #1a1a2e;
+  --color-space-600: #252540;
+  --color-space-500: #333355;
+  --color-cyan: #00ffff;
+  --color-cyan-dim: #00aaaa;
+  --color-magenta: #ff00ff;
+  --color-magenta-dim: #aa00aa;
+  --color-purple: #8b5cf6;
+  --color-lime: #00ff88;
+  --color-orange: #ff8800;
+  --color-solar: #ffff00;
+}
+
+:root {
+  --app-bg:
+    radial-gradient(1200px 520px at 85% -8%, rgba(0, 255, 255, 0.1), transparent 60%),
+    radial-gradient(900px 460px at 8% 108%, rgba(255, 136, 0, 0.12), transparent 56%),
+    linear-gradient(180deg, #080912 0%, #0a0a0f 35%, #090914 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--app-bg);
+  color: #f9fafb;
+  font-family: "Avenir Next", "Nunito Sans", "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+code, kbd, pre, .font-mono {
+  font-family: "Menlo", "Consolas", "Liberation Mono", monospace;
+}
+
+::selection {
+  background: rgba(0, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #333355;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ffff44;
+}
