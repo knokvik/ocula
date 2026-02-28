@@ -1,4 +1,4 @@
-# NeuroScape ML Visualizer
+# Ocula ML Visualizer
 
 Interactive 3D visualizer for machine learning algorithms, built with React, TypeScript, Vite, Three.js (R3F), and Zustand.
 
